@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<VersionHistory xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Versions>
+    <guid>88c6e773-ce31-480d-82f6-c3e327883280</guid>
+    <guid>ce846803-5175-4f87-a526-383b49b3fba5</guid>
+    <guid>6b56f272-1e7a-4729-be10-afcd3dc43144</guid>
+    <guid>a664d896-e289-47d0-81fc-2e3e268feb26</guid>
+  </Versions>
+  <History>
+    <int>-1</int>
+    <int>0</int>
+    <int>1</int>
+    <int>2</int>
+  </History>
+  <HighestSavedFromMajorReleases>
+    <int>610</int>
+    <int>610</int>
+    <int>610</int>
+    <int>610</int>
+  </HighestSavedFromMajorReleases>
+</VersionHistory>

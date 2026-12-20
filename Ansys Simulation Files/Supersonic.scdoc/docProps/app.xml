@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<Properties xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.spaceclaim.com/designDocument/appProperties">
+  <Application>SpaceClaim</Application>
+  <LengthScale>Normal</LengthScale>
+  <LengthType>MM</LengthType>
+  <AppVersion>1.0.0.0</AppVersion>
+</Properties>
