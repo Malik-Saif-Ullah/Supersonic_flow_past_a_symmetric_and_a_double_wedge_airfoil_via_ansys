@@ -417,7 +417,7 @@ If you re-run any case, update `data/forces_summary.csv` and run `analyze_result
 | File | What it contains |
 |---|---|
 | [`docs/Report.pdf`](Project_Report_Supersonic_Flow_Past_Airfoils.pdf) | LaTeX report with the meshes, the Fluent setup screenshots, contours and force reports for all eight cases |
-| [`docs/Applied_Aero_Airfoil_Comparison.pptx`](docs/Applied_Aero_Airfoil_Comparison.pptx) | 16 slide presentation: setup, convergence, force comparison, contour grids, shock analysis and conclusions |
+| [`docs/Applied_Aero_Airfoil_Comparison.pptx`](Presentation_Supersonic_Flow_Past_Airfoils.pdf) | 16 slide presentation: setup, convergence, force comparison, contour grids, shock analysis and conclusions |
 
 ---
 
