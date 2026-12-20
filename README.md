@@ -416,7 +416,7 @@ If you re-run any case, update `data/forces_summary.csv` and run `analyze_result
 
 | File | What it contains |
 |---|---|
-| [`docs/Report.pdf`](Project_Report_Supersonic_Flow_Past_Airfoils.pdf) | LaTeX report with the meshes, the Fluent setup screenshots, contours and force reports for all eight cases |
+| [`docs/Report.pdf`](Project_Report_Supersonic_Flow_Past_Airfoils.pdf) | Project report with the meshes, the Fluent setup, contours and force reports for all cases |
 | [`docs/Applied_Aero_Airfoil_Comparison.pptx`](Presentation_Supersonic_Flow_Past_Airfoils.pdf) | 16 slide presentation: setup, convergence, force comparison, contour grids, shock analysis and conclusions |
 
 ---
@@ -428,9 +428,9 @@ If you re-run any case, update `data/forces_summary.csv` and run `analyze_result
 * **Submitted to:** Dr. Ammar Mushtaq
 * **Date:** December 2026
 
-Hafsa Bibi
-Asad Saleem
-Malik Saif Ullah [LinkedIn](https://www.linkedin.com/in/maliksaifullah-wali)
+Hafsa Bibi \n
+Asad Saleem \n
+[Malik Saif Ullah](https://www.linkedin.com/in/maliksaifullah-wali)
 
 **References for the methods used**
 
