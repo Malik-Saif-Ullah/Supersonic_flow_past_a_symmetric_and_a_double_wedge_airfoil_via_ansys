@@ -1,0 +1,9 @@
+airfoil,mach,regime,drag_fx_N_per_m,lift_fy_N_per_m
+symmetric,0.3,subsonic,50.968,-0.008667
+symmetric,0.8,transonic,696.76837,10.181641
+symmetric,1.0,sonic,7800.2363,-0.49414063
+symmetric,2.0,supersonic,27374.721,0.39355469
+double_wedge,0.3,subsonic,49.310551,-0.86249542
+double_wedge,0.8,transonic,1806.9358,14.358398
+double_wedge,1.0,sonic,6489.6689,42.915039
+double_wedge,2.0,supersonic,8281.8105,53.03418

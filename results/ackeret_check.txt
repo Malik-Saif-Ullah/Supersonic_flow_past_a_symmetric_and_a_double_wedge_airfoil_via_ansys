@@ -1,0 +1,13 @@
+Double-wedge, M = 2.0, alpha = 0 deg, t/c = 0.10, facet half angle = 5.71 deg
+
+Attached oblique shock angle (theory)      : 35.0 deg
+Mach number behind shock / after expansion : 1.80 / 2.21
+Front-facet static pressure p/p_inf        : 1.366  (about 138 kPa)
+Rear-facet static pressure  p/p_inf        : 0.717  (about 73 kPa)
+
+Cd, Ackeret linear theory (wave drag)      : 0.0231
+Cd, shock-expansion theory (wave drag)     : 0.0232
+Cd, flat-plate friction, upper estimate    : 0.0048   (Re = 4.43e+07, T_inf = 300 K assumed)
+Cd, theory total (shock-expansion + friction): 0.0280
+Cd, Fluent (pressure + friction)           : 0.0292
+Fluent minus theory total                  : +4.3 %

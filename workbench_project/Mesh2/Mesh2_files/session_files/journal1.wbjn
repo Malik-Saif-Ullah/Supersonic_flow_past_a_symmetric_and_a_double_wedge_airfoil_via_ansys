@@ -1,0 +1,7 @@
+# encoding: utf-8
+# 2023 R2
+SetScriptVersion(Version="23.2.142")
+Save(Overwrite=True)
+Save(Overwrite=True)
+geometry1.Exit()
+Open(FilePath="D:/asad/NUST/1sem/AppliedAero/Aero_Project2/2Wedge/Mesh2/Mesh2.wbpj")
