@@ -431,6 +431,7 @@ If you re-run any case, update `data/forces_summary.csv` and run `analyze_result
 Hafsa Bibi
 Asad Saleem
 Malik Saif Ullah [LinkedIn](https://www.linkedin.com/in/maliksaifullah-wali)
+
 **References for the methods used**
 
 * Menter, F. R. (1994). Two-equation eddy-viscosity turbulence models for engineering applications. *AIAA Journal*, 32(8), 1598 to 1605.
