@@ -428,9 +428,7 @@ If you re-run any case, update `data/forces_summary.csv` and run `analyze_result
 * **Submitted to:** Dr. Ammar Mushtaq
 * **Date:** December 2026
 
-Hafsa Bibi \n
-Asad Saleem \n
-[Malik Saif Ullah](https://www.linkedin.com/in/maliksaifullah-wali)
+Hafsa Bibi  |  Asad Saleem  |  [Malik Saif Ullah](https://www.linkedin.com/in/maliksaifullah-wali)
 
 **References for the methods used**
 
